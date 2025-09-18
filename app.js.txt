@@ -1,0 +1,55 @@
+// بحث عن الكلية المناسبة
+document.getElementById('studentForm').addEventListener('submit', function (e) {
+  e.preventDefault();
+
+  let score = parseFloat(document.getElementById('score').value);
+  let budget = parseFloat(document.getElementById('budget').value);
+
+  fetch('universities.json')
+    .then(res => res.json())
+    .then(data => {
+      let results = [];
+
+      data.forEach(univ => {
+        univ.faculties.forEach(fac => {
+          if (score >= fac.min_score && budget >= fac.fees) {
+            results.push(`${univ.university} - ${fac.name} (المصروفات: ${fac.fees} جنيه)`);
+          }
+        });
+      });
+
+      let resultsDiv = document.getElementById('results');
+      resultsDiv.innerHTML = results.length ? results.join('<br>') : "لا توجد كلية مناسبة للبيانات المدخلة.";
+    });
+});
+
+// اقتراح كلية جديدة
+document.getElementById('suggestForm').addEventListener('submit', function (e) {
+  e.preventDefault();
+
+  let univ = document.getElementById('sugUniversity').value;
+  let fac = document.getElementById('sugFaculty').value;
+  let score = parseFloat(document.getElementById('sugScore').value);
+  let fees = parseFloat(document.getElementById('sugFees').value);
+
+  let suggestion = `${univ} - ${fac} (حد أدنى: ${score}%, مصروفات: ${fees} جنيه)`;
+
+  let suggestionsDiv = document.getElementById('suggestions');
+  let oldContent = suggestionsDiv.innerHTML;
+  suggestionsDiv.innerHTML = oldContent + "<br>" + suggestion;
+
+  // تخزين مؤقت في المتصفح
+  let saved = JSON.parse(localStorage.getItem('suggestions')) || [];
+  saved.push(suggestion);
+  localStorage.setItem('suggestions', JSON.stringify(saved));
+
+  document.getElementById('suggestForm').reset();
+});
+
+// تحميل الاقتراحات القديمة عند فتح الصفحة
+window.onload = function () {
+  let saved = JSON.parse(localStorage.getItem('suggestions')) || [];
+  if (saved.length) {
+    document.getElementById('suggestions').innerHTML = saved.join('<br>');
+  }
+};

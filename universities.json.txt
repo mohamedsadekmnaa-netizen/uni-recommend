@@ -1,0 +1,81 @@
+[
+  {
+    "university": "جامعة مصر للعلوم والتكنولوجيا",
+    "location": "6 أكتوبر - الجيزة",
+    "faculties": [
+      { "name": "الطب البشري", "min_score": 85, "tuition": 165000 },
+      { "name": "طب الأسنان", "min_score": 82, "tuition": 145000 },
+      { "name": "العلاج الطبيعي", "min_score": 78, "tuition": 95000 },
+      { "name": "الصيدلة", "min_score": 73, "tuition": 95000 },
+      { "name": "الهندسة", "min_score": 70, "tuition": 70000 },
+      { "name": "علوم الحاسب", "min_score": 65, "tuition": 70000 },
+      { "name": "الإعلام", "min_score": 55, "tuition": 55000 },
+      { "name": "التمريض", "min_score": 55, "tuition": 55000 },
+      { "name": "الاقتصاد والإدارة", "min_score": 55, "tuition": 60000 }
+    ]
+  },
+  {
+    "university": "جامعة 6 أكتوبر",
+    "location": "6 أكتوبر - الجيزة",
+    "faculties": [
+      { "name": "الطب البشري", "min_score": 82, "tuition": 160000 },
+      { "name": "طب الأسنان", "min_score": 80, "tuition": 135000 },
+      { "name": "الصيدلة", "min_score": 74, "tuition": 90000 },
+      { "name": "العلاج الطبيعي", "min_score": 78, "tuition": 85000 },
+      { "name": "الهندسة", "min_score": 68, "tuition": 65000 },
+      { "name": "علوم الحاسب", "min_score": 62, "tuition": 60000 },
+      { "name": "الإعلام", "min_score": 55, "tuition": 45000 },
+      { "name": "التربية", "min_score": 55, "tuition": 35000 },
+      { "name": "اللغات والترجمة", "min_score": 55, "tuition": 42000 },
+      { "name": "الاقتصاد والإدارة", "min_score": 55, "tuition": 40000 },
+      { "name": "السياحة والفنادق", "min_score": 55, "tuition": 21000 }
+    ]
+  },
+  {
+    "university": "جامعة MSA",
+    "location": "6 أكتوبر - الجيزة",
+    "faculties": [
+      { "name": "طب الأسنان", "min_score": 77, "tuition": 187190 },
+      { "name": "العلاج الطبيعي", "min_score": 75, "tuition": 115610 },
+      { "name": "الصيدلة", "min_score": 71, "tuition": 118100 },
+      { "name": "التكنولوجيا الحيوية", "min_score": 55, "tuition": 92460 },
+      { "name": "الهندسة", "min_score": 68, "tuition": 89080 },
+      { "name": "علوم الحاسب", "min_score": 60, "tuition": 89280 },
+      { "name": "الفنون والتصميم", "min_score": 55, "tuition": 91000 },
+      { "name": "علوم الإدارة", "min_score": 55, "tuition": 82770 },
+      { "name": "الإعلام", "min_score": 55, "tuition": 77510 },
+      { "name": "اللغات والترجمة", "min_score": 55, "tuition": 56660 }
+    ]
+  },
+  {
+    "university": "جامعة مصر الدولية",
+    "location": "العاصمة الإدارية الجديدة",
+    "faculties": [
+      { "name": "الطب البشري", "min_score": 82, "tuition": 232000 },
+      { "name": "طب الأسنان", "min_score": 80, "tuition": 232000 },
+      { "name": "العلاج الطبيعي", "min_score": 78, "tuition": 187000 },
+      { "name": "الصيدلة", "min_score": 74, "tuition": 145300 },
+      { "name": "الهندسة", "min_score": 68, "tuition": 109000 },
+      { "name": "علوم الحاسب", "min_score": 62, "tuition": 125000 },
+      { "name": "إدارة الأعمال", "min_score": 55, "tuition": 108600 },
+      { "name": "الألسن", "min_score": 55, "tuition": 75000 }
+    ]
+  },
+  {
+    "university": "جامعة الدلتا",
+    "location": "المنصورة - الدقهلية",
+    "faculties": [
+      { "name": "الطب البشري", "min_score": 85, "tuition": 230000 },
+      { "name": "طب الأسنان", "min_score": 82, "tuition": 180000 },
+      { "name": "العلاج الطبيعي", "min_score": 80, "tuition": 125000 },
+      { "name": "الصيدلة", "min_score": 80, "tuition": 140000 },
+      { "name": "الهندسة", "min_score": 70, "tuition": 61000 },
+      { "name": "الذكاء الاصطناعي", "min_score": 65, "tuition": 75000 },
+      { "name": "تكنولوجيا العلوم الصحية", "min_score": 62, "tuition": 65000 },
+      { "name": "إدارة الأعمال", "min_score": 58, "tuition": 39000 },
+      { "name": "الآداب", "min_score": 55, "tuition": 36000 },
+      { "name": "الحقوق", "min_score": 55, "tuition": 39000 },
+      { "name": "هندسة الطاقة", "min_score": 70, "tuition": 66000 }
+    ]
+  }
+]

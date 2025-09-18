@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>دليل الجامعات الخاصة</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>اختر كليتك الأنسب</h1>
+  
+  <!-- نموذج البحث -->
+  <form id="studentForm">
+    <label>المجموع (%):</label>
+    <input type="number" id="score" required><br>
+
+    <label>الميزانية (جنيه):</label>
+    <input type="number" id="budget" required><br>
+
+    <label>المكان:</label>
+    <input type="text" id="location" placeholder="مثال: القاهرة"><br>
+
+    <button type="submit">ابحث</button>
+  </form>
+
+  <div id="results"></div>
+
+  <hr>
+
+  <!-- نموذج اقتراح كلية -->
+  <h2>اقترح كلية جديدة</h2>
+  <form id="suggestForm">
+    <label>اسم الجامعة:</label>
+    <input type="text" id="sugUniversity" required><br>
+
+    <label>اسم الكلية:</label>
+    <input type="text" id="sugFaculty" required><br>
+
+    <label>الحد الأدنى (%):</label>
+    <input type="number" id="sugScore" required><br>
+
+    <label>المصروفات (جنيه):</label>
+    <input type="number" id="sugFees" required><br>
+
+    <button type="submit">إرسال الاقتراح</button>
+  </form>
+
+  <div id="suggestions"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
+
